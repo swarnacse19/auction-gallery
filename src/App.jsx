@@ -3,6 +3,7 @@ import './App.css'
 import Navbar from './components/navbar/Navbar'
 import Banner from './components/banner/Banner'
 import Footer from './components/footer/Footer'
+import Auctions from './components/Auction/Auctions'
 
 function App() {
 
@@ -10,6 +11,7 @@ function App() {
     <>
       <Navbar></Navbar>
       <Banner></Banner>
+      <Auctions></Auctions>
       <Footer></Footer>
     </>
   )
