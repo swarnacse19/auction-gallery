@@ -6,7 +6,7 @@ function Auctions() {
     <div className='p-[140px] bg-sky-50'>
       <h1 className='text-[#0E2954] text-3xl font-medium mb-4'>Active Auctions</h1>
       <p className='text-neutral-400 text-2xl'>Discover and bid on extraordinary items</p>
-      <div>
+      <div className='my-9'>
         <div className="left-container">
             <Table></Table>
         </div>

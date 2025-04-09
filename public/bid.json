@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "title": "Vintage Leica M3 Camera",
+        "description": "Classic film camera, highly collectible and in pristine condition.",
+        "currentBidPrice": 2850,
+        "timeLeft": "2 Days left",
+        "bidsCount": 10,
+        "image": "https://i.ibb.co.com/fdDzz52x/Bid1-min.png"
+      },
+      {
+        "id": 2,
+        "title": "1965 Gibson SG Standard Electric Guitar",
+        "description": "Iconic vintage electric guitar known for its unique sound and feel.",
+        "currentBidPrice": 2850,
+        "timeLeft": "2 Days left",
+        "bidsCount": 14,
+        "image": "https://i.ibb.co.com/cXTtHwx3/Bid2-min.png"
+      },
+      {
+        "id": 3,
+        "title": "Original Apple Macintosh 128K (1984)",
+        "description": "The first Macintosh, a milestone in computing history.",
+        "currentBidPrice": 2850,
+        "timeLeft": "2 Days left",
+        "bidsCount": 8,
+        "image": "https://i.ibb.co.com/Zzm4dssv/Bid3-min.png"
+      },
+      {
+        "id": 4,
+        "title": "Rolex Submariner 16610",
+        "description": "Luxury dive watch, stainless steel, automatic movement.",
+        "currentBidPrice": 2850,
+        "timeLeft": "2 Days left",
+        "bidsCount": 20,
+        "image": "https://i.ibb.co.com/TqBDkbPb/Bid4-min.png"
+      },
+      {
+        "id": 5,
+        "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+        "description": "Rare collector’s item with original cover design.",
+        "currentBidPrice": 2850,
+        "timeLeft": "2 Days left",
+        "bidsCount": 7,
+        "image": "https://i.ibb.co.com/356nPnsG/Bid5-min.png"
+      },
+      {
+        "id": 6,
+        "title": "Mid-Century Modern Eames Lounge Chair",
+        "description": "Timeless design piece from the mid-century era.",
+        "currentBidPrice": 2850,
+        "timeLeft": "2 Days left",
+        "bidsCount": 11,
+        "image": "https://i.ibb.co.com/v4G2F1Jf/Bid6-min.png"
+      },
+      {
+        "id": 7,
+        "title": "Banksy Original Screen Print",
+        "description": "Original artwork by the renowned street artist Banksy.",
+        "currentBidPrice": 2850,
+        "timeLeft": "2 Days left",
+        "bidsCount": 18,
+        "image": "https://i.ibb.co.com/yFvFrBzN/Bid7-min.png"
+      }
+]
