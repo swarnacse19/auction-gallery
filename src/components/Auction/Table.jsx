@@ -1,7 +1,7 @@
 import React from 'react';
 import Data from './Data';
 
-function Table({bids, handleMarked}) {
+function Table({bids, handleMarked, marked}) {
 
   return (
     <div>
@@ -17,7 +17,7 @@ function Table({bids, handleMarked}) {
         </thead>
         <tbody>
           {
-            bids.map(bid => <Data key={bid.id} bid={bid} handleMarked={handleMarked}></Data> )
+            bids.map(bid => <Data key={bid.id} bid={bid} handleMarked={handleMarked} marked={marked}></Data> )
           }
         </tbody>
       </table>
