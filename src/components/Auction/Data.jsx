@@ -14,11 +14,9 @@ function Data({bid, handleMarked, marked}) {
       <td className="text-center font-semibold text-gray-800">${bid.currentBidPrice}</td>
       <td className="text-center">{bid.timeLeft}</td>
       <td className="text-center">
-      <button onClick={() => handleMarked(bid)} className={`p-2 rounded-full ${
-    isMarked && "cursor-not-allowed"
-  }`}>
+      <button onClick={() => handleMarked(bid)} >
           {isMarked ? (
-            <IoMdHeart size={25} className="text-red-500" />
+            <IoMdHeart size={25} className="text-red-500 cursor-not-allowed" />
           ) : (
             <IoMdHeartEmpty size={25} />
           )}

@@ -30,7 +30,7 @@ function Navbar() {
         <div className="w-10 rounded-full">
           <img
             alt="Tailwind CSS Navbar component"
-            src="https://i.ibb.co.com/Nnd26Wy0/user-2.png" />
+            src="https://i.ibb.co.com/fVmG8sb9/user-2.png" />
         </div>
       </div>
     </div>

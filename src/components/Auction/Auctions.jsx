@@ -17,14 +17,11 @@ function Auctions() {
 
     const handleMarked = (bid) =>{
       const isAlreadyMarked = marked.some(item => item.id === bid.id);
-  
-      if (isAlreadyMarked) {
-        setMarked(marked.filter(item => item.id !== bid.id));
-        minusAmount(bid.currentBidPrice);
-      } else {
-        setMarked([...marked, bid]);
+     
+      if(!isAlreadyMarked) {
+        setMarked([...marked, bid]); 
         handleAmount(bid.currentBidPrice);
-      }      
+      }
     }
     //console.log(marked.length);
 
@@ -32,14 +29,16 @@ function Auctions() {
       setAmount(amount + bal);
     }
 
+    const handleRemoved = (mark) => {
+      setMarked(marked.filter(item => item.id !== mark.id));
+      minusAmount(mark.currentBidPrice);
+    }
+
     const minusAmount = (bal) =>
     {
       setAmount(amount - bal);
     }
 
-    const formatAmount = (amt) => {
-      return amt.toString().padStart(4, '0');
-    };
 
   return (
     <div className='p-20 bg-sky-50'>
@@ -47,12 +46,12 @@ function Auctions() {
       <p className='text-neutral-400 text-2xl'>Discover and bid on extraordinary items</p>
       <div className='my-9 flex justify-between gap-5'>
       <div className="left-container w-[70%]">
-            <Table bids={bids} handleMarked={handleMarked} marked={marked}></Table>
-        </div>
-        <div className="right-container w-[30%] bg-white rounded-xl self-start">
-        <div className="flex justify-center items-center gap-2 p-4">
+          <Table bids={bids} handleMarked={handleMarked} marked={marked}></Table>
+      </div>
+      <div className="right-container w-[30%] bg-white rounded-xl self-start">
+        <div className="flex justify-center items-center text-blue-400 gap-2 p-4">
         <FaRegHeart size={25}/>
-        <h1 className="text-3xl font-semibold text-gray-800">Favorite Items</h1>
+        <h1 className="text-3xl font-semibold">Favorite Items</h1>
         </div>
         
         <div>
@@ -78,16 +77,16 @@ function Auctions() {
               </div>
 
               <div className="w-[70%]">
-              <h1 className="text-base font-semibold overflow mb-2">{mark.title}</h1>
+              <h1 className=" font-semibold overflow mb-2">{mark.title}</h1>
               <div className="flex gap-6 text-sm text-gray-600">
                 <p>${mark.currentBidPrice}</p>
                 <p>Bids: {mark.bidsCount}</p>
               </div>
             </div>
 
-            <div className="">
+            <button onClick={() => handleRemoved(mark)} className="">
               <FiX size={25} className="text-red-500 cursor-pointer" />
-            </div>
+            </button>
           </div>
               </>)
             )
@@ -98,7 +97,7 @@ function Auctions() {
         <hr className='border-neutral-300'/>
         <div className='flex justify-between p-6'>
           <h1 className='text-xl font-medium'>Total bids Amount</h1>
-          <h1 className='text-xl font-medium'>${formatAmount(amount)}</h1>
+          <h1 className='text-xl font-medium'>${amount}</h1>
         </div>
         </div>
       </div>
