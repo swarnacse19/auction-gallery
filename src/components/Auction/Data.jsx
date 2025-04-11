@@ -1,9 +1,21 @@
 import React from 'react';
 import { IoMdHeartEmpty, IoMdHeart } from "react-icons/io";
+import { toast } from 'react-toastify';
 
 function Data({bid, handleMarked, marked}) {
 
   const isMarked = marked.some(item => item.id === bid.id);
+
+  const handleClick = () => {
+    handleMarked(bid);
+    if (!isMarked) {
+      toast.success("Item added successfully!", {
+        position: "top-right",
+        autoClose: 5000,
+        closeOnClick: true,
+      });
+    }
+  }
 
   return (
     <tr key={bid.id} className="border-t border-neutral-400 hover:bg-gray-50 text-gray-700">
@@ -14,7 +26,7 @@ function Data({bid, handleMarked, marked}) {
       <td className="text-center font-semibold text-gray-800">${bid.currentBidPrice}</td>
       <td className="text-center">{bid.timeLeft}</td>
       <td className="text-center">
-      <button onClick={() => handleMarked(bid)} >
+      <button onClick={handleClick} >
           {isMarked ? (
             <IoMdHeart size={25} className="text-red-500 cursor-not-allowed" />
           ) : (
