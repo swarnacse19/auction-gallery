@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { FaRegHeart } from "react-icons/fa";
 import { FiX } from "react-icons/fi";
 import Table from './Table';
+import { toast } from 'react-toastify';
 
 function Auctions() {
 
@@ -32,6 +33,12 @@ function Auctions() {
     const handleRemoved = (mark) => {
       setMarked(marked.filter(item => item.id !== mark.id));
       minusAmount(mark.currentBidPrice);
+
+      toast.warn("Item removed to your favorite list!", {
+        position: "top-right",
+        autoClose: 5000,
+        closeOnClick: true,
+      });
     }
 
     const minusAmount = (bal) =>

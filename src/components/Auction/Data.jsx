@@ -9,7 +9,7 @@ function Data({bid, handleMarked, marked}) {
   const handleClick = () => {
     handleMarked(bid);
     if (!isMarked) {
-      toast.success("Item added successfully!", {
+      toast.success("Item added to your favorite list!", {
         position: "top-right",
         autoClose: 5000,
         closeOnClick: true,
@@ -30,7 +30,7 @@ function Data({bid, handleMarked, marked}) {
           {isMarked ? (
             <IoMdHeart size={25} className="text-red-500 cursor-not-allowed" />
           ) : (
-            <IoMdHeartEmpty size={25} />
+            <IoMdHeartEmpty size={25} className='cursor-pointer'/>
           )}
         </button>
       </td>
